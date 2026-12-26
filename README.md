@@ -17,6 +17,18 @@ mvn spring-boot:run
 
 应用默认运行于 `http://localhost:8080`。
 
+## Docker 运行
+
+```bash
+docker build -t springboot-demo:local .
+docker run --rm -p 8080:8080 springboot-demo:local
+```
+
+应用启动后可访问：
+
+- `http://localhost:8080/`
+- `http://localhost:8080/health`
+
 ## 测试
 
 ```bash
